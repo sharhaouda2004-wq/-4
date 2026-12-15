@@ -1,0 +1,208 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>سيرتي الذاتية - شرحة اياد عودة</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+
+    <style>
+        /* TODO 1: تنسيق الصفحة والخط */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a;
+            color: #f1f5f9;
+            line-height: 1.7;
+            margin: 0;
+            padding: 30px 15px;
+        }
+
+        /* TODO 6: ظل الحاوية (.cv-container) */
+        .cv-container {
+            max-width: 850px;
+            margin: 0 auto;
+            background-color: #1e293b;
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 5px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        /* TODO 2: رأس بخلفية متدرجة (.cv-header) */
+        .cv-header {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            padding: 35px 20px;
+            border-radius: 14px;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        /* TODO 7: صورة دائرية */
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 3px solid #4caf50;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        /* TODO 3: المهارات على شكل وسوم */
+        .skills-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+            .skills-list li {
+                display: inline-block;
+                background: #2563eb;
+                color: #ffffff;
+                padding: 5px 15px;
+                margin: 5px;
+                border-radius: 20px;
+                font-size: 14px;
+            }
+
+        /* TODO 4: جدول منسق */
+        .education-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+            .education-table th,
+            .education-table td {
+                border: 1px solid #475569;
+                padding: 12px;
+                text-align: right;
+            }
+
+            .education-table th {
+                background-color: #0f172a;
+                color: #4caf50;
+            }
+
+            .education-table tr:nth-child(even) {
+                background-color: #273549;
+            }
+
+        /* TODO 5: تنسيق الروابط */
+        a {
+            color: #4caf50;
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+            a:hover {
+                color: #81c784;
+                text-decoration: underline;
+            }
+
+        section, footer {
+            margin-top: 24px;
+        }
+
+        h2 {
+            border-bottom: 1px solid #334155;
+            padding-bottom: 6px;
+            margin-bottom: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="cv-container">
+        <header class="cv-header">
+            <img src="https://via.placeholder.com/150" alt="الصورة الشخصية" class="profile-img" />
+            <h1>شرحة اياد عودة</h1>
+            <p>طالبة نظم معلومات إدارية | مهتمة بتطوير الويب وإدارة البيانات</p>
+            <p>
+                البريد الإلكتروني: sharhaouda2004@gmail.com | الهاتف: +970 123456789 |
+                <a href="#">GitHub</a>
+            </p>
+        </header>
+
+        <section>
+            <h2>نبذة عني</h2>
+            <p>
+                طالبة بكالوريوس في نظم المعلومات الإدارية، أجمع بين فهم آليات عمل المؤسسات وتنظيم البيانات وبين تطوير واجهات الويب باستخدام HTML و CSS. أسعى لتطبيق المفاهيم التقنية والإدارية في مشاريع عملية واضحة ومنظمة.
+            </p>
+        </section>
+
+        <section>
+            <h2>المهارات</h2>
+            <ul class="skills-list">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>نظم المعلومات الإدارية</li>
+                <li>تحليل وتنظيم البيانات</li>
+                <li>Git &amp; GitHub</li>
+                <li>التصميم المتجاوب</li>
+                <li>حل المشكلات</li>
+                <li>العمل الجماعي</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>المؤهلات الدراسية</h2>
+            <table class="education-table">
+                <thead>
+                    <tr>
+                        <th>الدرجة العلمية</th>
+                        <th>المؤسسة</th>
+                        <th>السنة</th>
+                        <th>الحالة</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>بكالوريوس نظم معلومات إدارية</td>
+                        <td>الجامعة</td>
+                        <td>2022 - حتى الآن</td>
+                        <td>قيد الدراسة</td>
+                    </tr>
+                    <tr>
+                        <td>شهادة الثانوية العامة (الفرع الأدبي)</td>
+                        <td>المدرسة الثانوية</td>
+                        <td>حتى 2022</td>
+                        <td>مكتملة</td>
+                    </tr>
+                    <tr>
+                        <td>تطبيقات ومشاريع تطوير الويب والبيانات</td>
+                        <td>مشاريع ومهام أكاديمية</td>
+                        <td>2024 - 2026</td>
+                        <td>مستمرة</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>المشاريع</h2>
+            <ul>
+                <li>صفحة سيرة ذاتية وتنسيق واجهات باستخدام HTML و CSS</li>
+                <li>تصميم نماذج إدخال وواجهات منظمة للمعلومات الإدارية</li>
+                <li>إدارة النسخ ورفع المهام والمشاريع عبر Git و GitHub</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>اللغات</h2>
+            <ul>
+                <li>العربية (اللغة الأم)</li>
+                <li>الإنجليزية (جيد في قراءة المصطلحات التقنية والمراجع)</li>
+            </ul>
+        </section>
+
+        <footer>
+            <h2>تواصل معي</h2>
+            <p>
+                <a href="#">LinkedIn</a> |
+                <a href="#">GitHub</a> |
+                <a href="mailto:sharhaouda2004@gmail.com">راسل عبر البريد</a>
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
